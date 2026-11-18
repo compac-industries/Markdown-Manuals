@@ -2,7 +2,7 @@
 
 <font size="7">
 
-# C5000 CNG Dispenser
+# C5K CNG Dispenser
 
 <font size="8">
 
@@ -10,11 +10,15 @@ Installation and Service Manual
 
 <font size="3">
 
-Updated 10 November 2026
+Updated 18 November 2026
 
 <font size ="65">
 
-Compac C5K CNG Dispenser (Legend model shown)
+LASER
+
+![image](15.2.1_CNG_Laser.png)
+
+LEGEND
 
 ![image](15.2.0_CNG_Legend.png)
 
@@ -75,7 +79,7 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="3">
 
-[Site System Design](#site-system-design)
+[System design](#system-design)
 
 [Mechanical Safety](#mechanical-safety)
 
@@ -84,280 +88,235 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="5">
 
-[**2.0 Introduction**](#20-introduction)
+[**Features of the Compac C5K CNG Dispenser**](#features-of-the-compac-c5k-cng-dispenser)
 
 <font size ="3">
 
 <font size ="5">
 
-[**3.0 Refuelling Modes**](#30-refuelling-modes)
+[**Dispenser Operation**](#dispenser-operation)
+
+<font size ="3">
+
+[How to operate](#how-to-operate)
+
+[How to view the electronic Totalizers](#how-to-view-the-electronic-totalizers)
+
+<font size ="5">
+
+[**Installation**](#installation)
+
+<font size ="3">
+
+[Footprint](#footprint)
+
+[P&ID](#pid)
+
+[Electrical Schematic](#electrical-schematic)
+
+
+
+[Mechanical Installation](#mechanical-installation)
+
+[Electrical Installation](#electrical-installation)
+
+<font size ="5">
+
+[**Commissioning - Electrical**](#commissioning---electrical)
 
 <font size ="3">
 
 <font size ="5">
 
-[**4.0 Installation**](#40-installation)
-
-<font size ="3">
-
-
-<font size ="5">
-
-[**5.0 Commissioning - Electrical**](#50-commissioning---electrical)
-
-<font size ="3">
-
-
-<font size ="5">
-
-[**6.0 Commissioning - Mechanical**](#60-commissioning---mechanical)
+[**Commissioning - Mechanical**](#commissioning---mechanical)
 
 <font size ="3">
 
 <font size ="5">
 
-[**7.0 Dispenser settings**](#70-dispenser-settings)
+[**Dispenser settings**](#dispenser-settings)
 
 <font size ="3">
 
-[7.0.1 Dispenser set up master list of settings](#701-dispenser-set-up-master-list-of-settings) 
+[**Compac factory default settings for Parameter and K Factor switches**](#compac-factory-default-settings-for-parameter-and-k-factor-switches) 
 
-[**7.1 Parameter Switch**](#71-parameter-switch)
+[**Parameter Switch**](#parameter-switch)
 
-[7.1.1 Software Version](#711-software-version)
+[Software Version](#software-version)
 
-[7.1.2 Pump Number **PnA**](#712-pump-number-pna)
+[Pump Number **PnA**](#pump-number-pna)
 
-[7.1.3 Current Pressure](#713-current-pressure) 
+[Current Pressure](#current-pressure) 
 
-[7.1.4 Standalone setting **bA**](#714-ba-standalone-setting)
+[Standalone setting **bA**](#standalone-setting-ba)
 
-[7.1.5 Unit Price **PrA**](#715-unit-price-pra)
+[Unit Price **PrA**](#unit-price-pra)
 
-[7.1.6 Minimum Flow Rate **LFA**](#716-minimum-flow-rate-lfa) 
+[Minimum Flow Rate **LFA**](#minimum-flow-rate-lfa) 
 
-[7.1.7 Maximum Flow Rate **HFA**](#717-maximum-flow-rate-hfa)
+[Maximum Flow Rate **HFA**](#maximum-flow-rate-hfa)
 
-[7.1.7 Changing the b Setting](#717-changing-the-b-setting)
+[Changing the b Setting](#changing-the-b-setting)
 
-[7.1.8 Heat of Compression **HCA**](#718-heat-of-compression-hca)
+[Heat of Compression **HCA**](#heat-of-compression-hca)
 
-[7.1.9 **b** setting](#719-b-setting)
+[**b** setting](#b-setting)
 
-[7.1.10 Slave Display configuration **dS**](#7110-slave-display-configuration-ds)
+[Slave Display configuration **dS**](#slave-display-configuration-ds)
 
-[7.1.11 Custom Display Configuration **dC**](#7111-custom-display-configuration-dc)
+[Custom Display Configuration **dC**](#custom-display-configuration-dc)
 
-[7.1.12 Custom Display configuration **dP**](#7112-custom-display-configuration-dp)
+[Custom Display configuration **dP**](#custom-display-configuration-dp)
 
-[7.1.13 Custom Display configuration **du**](#7113-custom-display-configuration-du)
+[Custom Display configuration **du**](#custom-display-configuration-du)
 
-[7.1.14 Electronic Totalizers](#7114-electronic-totalizers)
 
-[**7.2 K-Factor Switch**](#72-k-factor-switch)
+[**K-Factor Switch**](#k-factor-switch)
 
-[7.2.1 Dispenser settings **C-A**](#721-dispenser-settings-c-a) 
+[Dispenser settings **C-A**](#dispenser-settings-c-a) 
 
-[7.2.2 Meter ID **id-A**](#722-meter-id-id-a)
+[Meter ID **id-A**](#meter-id-id-a)
 
-[7.2.3 Meter Temperature Calibration **E-A**](#723-meter-temperature-calibration-e-a) 
+[Meter Temperature Calibration **E-A**](#meter-temperature-calibration-e-a) 
 
-[7.2.4 Meter Density Calibration **dIS-A**](#724-meter-density-calibration-dis-a)
+[Meter Density Calibration **dIS-A**](#meter-density-calibration-dis-a)
 
-[7.2.5 **LdA**](#725-lda)
+[**LdA**](#lda)
 
-[7.2.6 **Hose-b**](#726-hose-b)
+[**Hose-b**](#hose-b)
 
-[7.2.7 Display settings **Disp**](#727-display-settings-disp)
+[Display settings **Disp**](#display-settings-disp)
 
-[7.2.8 Target fill pressure **FPA**](#728-target-fill-pressure-fpa)
+[Target fill pressure **FPA**](#target-fill-pressure-fpa)
 
-[7.2.9 **hPA**](#729-hpa)
+[**hPA**](#hpa)
 
-[7.2.10 Overfill pressure **OPA**](#7210-overfill-pressure-opa)
+[Overfill pressure **OPA**](#overfill-pressure-opa)
 
-[7.2.11 CNG setting **cn9 C**](#7211-cng-setting-cn9-c)
+[CNG setting **cn9 C**](#cng-setting-cn9-c)
 
-[7.2.12 **uALu tA**](#7212-ualu-ta)
+[**uALu tA**](#ualu-ta)
 
-[7.2.13 CNG Region **Cn9r9n**](#7213-cng-region-cn9r9n)
+[CNG Region **Cn9r9n**](#cng-region-cn9r9n)
 
-[7.2.14 Density Factor **dSF**](#7214-density-factor-dsf)
+[Density Factor **dSF**](#density-factor-dsf)
 
-[7.2.15 Ambient Temperature **E-Anb**](#7215-ambient-temperature-e-anb)
+[Ambient Temperature **E-Anb**](#ambient-temperature-e-anb)
 
-[7.2.16 Low Pressure point calibration **uA1L**](#7216-low-pressure-point-calibration-ua1l)
+[Low Pressure point calibration **uA1L**](#low-pressure-point-calibration-ua1l)
 
-[7.2.17 Low Pressure point calibration **ub1L**](#7217-low-pressure-point-calibration-ub1l)
+[Low Pressure point calibration **ub1L**](#low-pressure-point-calibration-ub1l)
 
-[7.2.18 Low Pressure point calibration **uA1H**](#7218-low-pressure-point-calibration-ua1h)
+[Low Pressure point calibration **uA1H**](#low-pressure-point-calibration-ua1h)
 
-[7.2.19 Low Pressure point calibration **ub1H**](#7219-low-pressure-point-calibration-ub1h)
+[Low Pressure point calibration **ub1H**](#low-pressure-point-calibration-ub1h)
 
-[7.2.20 Overfill time **deb**](#7220-overfill-time-deb)
+[Overfill time **deb**](#overfill-time-deb)
 
-[7.2.21 **SdEL**](#7221-sdel)
+[**SdEL**](#sdel)
 
-[7.2.22 **9A**](#7222-9a) 
+[**9A**](#9a) 
 
-[7.2.23 K Factor **FA**](#7223-k-factor-fa)
+[K Factor **FA**](#k-factor-fa)
 
-[7.2.24 C Configuration **C**](#7224-c-configuration-c)
+[C Configuration **C**](#c-configuration-c)
 
-[7.2.25 Comms protocol **cc**](#7225-comms-protocol-cc)
+[Comms protocol **cc**](#comms-protocol-cc)
 
-[7.2.26 **nbC0n5**](#7226-nbc0n5)
+[**nbC0n5**](#nbc0n5)
 
-[7.2.27 **Sd A**](#7227-sd-a)
+[**Sd A**](#sd-a)
 
-[7.2.28 **PcutA**](#7228-pcuta)
+[**PcutA**](#pcuta)
 
-[7.2.29 **Pr1A**](#7229-pr1a)
+[**Pr1A**](#pr1a)
 
-[7.2.30 **PrHA**](#7230-prha)
+[**PrHA**](#prha)
 
-[7.2.31 **nA**](#7231-na)
+[**nA**](#na)
 
-[7.2.32 GPIO setting **9pi0**](#7232-gpio-setting-9pi0)
+[GPIO setting **9pi0**](#gpio-setting-9pi0)
 
-[7.2.33 GPIO Pu setting **9pi0 Pu**](#7233-gpio-pu-setting-9pi0-pu)
+[GPIO Pu setting **9pi0 Pu**](#gpio-pu-setting-9pi0-pu)
 
+<font size ="5">
 
+[**Servicing**](#servicing)
 
+<font size ="3">
 
+[Degassing the Dispenser](#degassing-the-dispenser)
 
+[Scheduled Servicing](#scheduled-servicing)
 
+[Checking Dispenser operation](#checking-dispenser-operation)
 
+[Checking that the Solenoid is sealing](#checking-that-the-solenoid-is-sealing)
 
+[Checking the Regulator](#checking-the-regulator)
 
+[Checking the Over Pressure cut off operation](#checking-the-over-pressure-cut-off-operation) 
 
+[Checking for leaks](#97-checking-for-leaks)
 
+[Checking the Refuelling Hose for Leaks](#checking-the-refuelling-hose-for-leaks)
 
+[Checking Isolation Ball Valve operation](#checking-isolation-ball-valve-operation)
 
+[Checking the 3way valve operation](#checking-the-3way-valve-operation)  
 
+[Draining the Filter](#draining-the-filter)
 
+[Filter Element Replacement](#filter-element-replacement)
 
+[Solenoid Valve Seal replacement](#solenoid-valve-seal-replacement)
 
+[Solenoid Coil replacement](#solenoid-coil-replacement)
 
+[Complete Solenoid replacement](#complete-solenoid-replacement)
 
+[Regulator Valve Seal replacement](#regulator-valve-seal-replacement)
 
+[Isolation Valve Seal replacement](#isolation-valve-seal-replacement)
 
+[Bleed Valve Replacement](#bleed-valve-replacement)
 
+[Pressure Relief Valve Replacement](#pressure-relief-valve-replacement)
 
+[KG100 Meter Replacement](#kg100-meter-replacement)
 
+[Refuelling Hose Replacement](#refuelling-hose-replacement)
 
+[Power Supply Fuse Replacement](#power-supply-fuse-replacement)
 
+[Power Supply Replacement](#power-supply-replacement)
 
+[Processor Board Replacement](#processor-board-replacement)
 
+[Temperature Pressure Board Replacement](#temperature-pressure-board-replacement) 
 
+[Dispenser Software Upgrade or Replacement](#dispenser-software-upgrade-or-replacement)
+
+<font size ="5">
+
+[**Dispenser Calibration**]()
+
+<font size ="3">
+
+[Meter Calibration](#meter-calibration)
+
+[Pressure Transducer Calibration](#pressure-transducer-calibration) 
+
+[Ambient Temperature Sensor Calibration](#ambient-temperature-sensor-calibration)
 
 
 <font size ="5">
 
-[**8.0 Operation**](#80-operation)
+[**Spare Parts**](#spare-parts)
 
 <font size ="3">
 
-
-<font size ="5">
-
-[**9.0 Servicing**](#90-servicing)
-
-<font size ="3">
-
-[9.1 Degassing the Dispenser](#91-degassing-the-dispenser)
-
-[9.2 Scheduled Servicing](#92-scheduled-servicing)
-
-[9.3 Checking Dispenser operation](#93-checking-dispenser-operation)
-
-[9.4 Checking that the Solenoid is sealing](#94-checking-that-the-solenoid-is-sealing)
-
-[9.5 Checking the Regulator](#94-checking-that-the-solenoid-is-sealing)
-
-[9.6 Checking the Over Pressure cut off operation](#96-checking-the-over-pressure-cut-off-operation) 
-
-[9.7 Checking for leaks](#97-checking-for-leaks)
-
-[9.7.1 Checking the Refuelling Hose for Leaks](#971-checking-the-refuelling-hose-for-leaks)
-
-[9.8 Checking Isolation Ball Valve operation](#98-checking-isolation-ball-valve-operation)
-
-[9.9 Checking the 3way valve operation](#99-checking-the-3way-valve-operation)  
-
-[9.10 Draining the Filter](#910-draining-the-filter)
-
-[9.10.1 Filter Element Replacement](#9101-filter-element-replacement)
-
-[9.11 Solenoid Valve Seal replacement](#911-solenoid-valve-seal-replacement)
-
-[9.12 Solenoid Coil replacement](#912-solenoid-coil-replacement)
-
-[9.13 Complete Solenoid replacement](#913-complete-solenoid-replacement)
-
-[9.14 Regulator Valve Seal replacement](#914-regulator-valve-seal-replacement)
-
-[9.15 Isolation Valve Seal replacement](#915-isolation-valve-seal-replacement)
-
-[9.16 Bleed Valve Replacement](#916-bleed-valve-replacement)
-
-[9.17 Pressure Relief Valve Replacement](#917-pressure-relief-valve-replacement)
-
-[9.18 KG100 Meter Replacement](#918-kg100-meter-replacement)
-
-[9.19 Refuelling Hose Replacement](#919-refuelling-hose-replacement)
-
-[9.20 Power Supply Fuse Replacement](#920-power-supply-fuse-replacement)
-
-[9.21 Power Supply Replacement](#921-power-supply-replacement)
-
-[9.22 Processor Board Replacement](#922-processor-board-replacement)
-
-[9.23 Temperature Pressure Board Replacement](#923-temperature-pressure-board-replacement) 
-
-[9.24 Dispenser Software Upgrade or Replacement](#924-dispenser-software-upgrade-or-replacement)
-
-<font size ="5">
-
-[**10.0 Dispenser Calibration**](#100-dispenser-calibration)
-
-<font size ="3">
-
-[10.1 Meter Calibration](#101-meter-calibration)
-
-[10.2 Pressure Transducer Calibration](#102-pressure-transducer-calibration) 
-
-[10.3 Ambient Temperature Sensor Calibration](#103-ambient-temperature-sensor-calibration)
-
-
-Spare Parts
-
-When ordering spare parts, please quote the serial number of the Dispenser
-
-C5K Processor Board
-C5K Powers Supply Board
-C5K Comms Board
-C5K K Factor board
-C5K Slave Display board
-C5K TP Slave KG100 Mass FLow Meter
-
-
-
-|Seal kits for -25C rated C5K CNG Dispensers|Compac part number|
-|-----------------------------------|------------------|
-|Filter                             |F                 | 
-|Solenoid Seal Kit                  |F                 |                 
-|Regulator Seal kit                 |F                 |
-
-|Seal kits for -40C rated C5K CNG Dispensers|Compac part number|
-|-----------------------------------|------------------|
-|Filter                             |F                 | 
-|Solenoid Seal Kit                  |F                 |                 
-|Regulator Seal kit                 |F                 |
-
-
-
-
+<BR> 
 
 # Safety
 
@@ -365,11 +324,11 @@ C5K TP Slave KG100 Mass FLow Meter
 
 Please adhere to the following safety precautions at all times when working on the Compac C5K CNG Dispenser.<BR>
 Failure to observe these safety precautions could result in damage to the dispenser, injury, or death.<BR>
-Make ensure that you read and understand all safety precautions before operating the Compac C5K CNG Dispenser<BR>
+Ensure that you read and understand all safety precautions before operating the Compac C5K CNG Dispenser<BR>
 Failure to take adequate safety precautions could result in explosion, injury and loss of life.
 
-# Site System Design
-Ensure that the Site System design does not allow the dispenser inlet pressure to exceed its maximum rating.<BR>
+# System design
+Ensure that the system design does not allow the dispenser inlet pressure to exceed its maximum rating.<BR>
 The dispenser does not include any safeties to protect against excessive inlet pressure.<BR>
 If necessary, suitable protective devices should be fitted prior to the dispenser inlet.
 
@@ -393,32 +352,150 @@ Observe the following electrical precautions:<BR>
 - Always turn off the power to the dispenser before upgrading software or replacing components.
 - Always take basic anti-static precautions when working on the electronics, i.e., wearing a wristband with an earth strap. 
 
-# 2.0 Features of the Compac C5K CNG Dispenser
+# Features of the Compac C5K CNG Dispenser
 
-Compac C5K CNG dispensers are designed to provide safe and reliable dispensing of CNG fuels.<BR>
-They are available as:<BR> 
-- Single or Dual Hose<BR>
-- One, two or three line<BR>
-- Flow rates from 15 to 100kg/min<BR>
-- Choice of communication protocols or MODBUS
+<BR>
 
-Compac C5K CNG dispensers are controlled by the C5K Processor which has many advanced programmable features to suit your individual operation.<BR>
+# Dispenser Operation
 
-This manual contains the information required to operate and maintain your dispenser.<BR>
-Due to ongoing development and customised designs, some features are not available in every Dispenser model.<BR>
+# How to operate
 
-For clarity, this manual will refer to the amount dispay as the "Dollars" display. <BR>
-If you do not use dollars please substitute this for your local currency. 
+This is the operation of a standard Compac C5K CNG Dispenser
 
-**Laser C5K CNG Dispenser**
+**Note:** <BR>
+*Custom built C5K CNG dispensers may operate differently*
 
-![image](15.2.1_CNG_Laser.png)
+1. Lift the refuelling nozzle from its holster and attach to the vehicle fill point
+2. Press the green start switch and release
+3. Dispenser display will go through the 8888888s and fill will start
+4. When the vehicle is full and flow drops below the minimum flow raate, the Dispenser will time out on low flow. 
+5. Alternatively, if the Dispenser has a preset keypad, the fill will stop when the preset amount is reached.
+6. Return the refeulling nozzle to its holster
 
-# 3.0 Refuelling Modes
+**Notes:**<BR>
+1. The dispenser will stop briefly during the fill to take pressure measurements.
+2. If the Dispenser has a latching ON/OFF rotary start switch, turn off after fill has finished
+3. Filling can be terminated at at time during the fill by pressing the Red stop button which closes the Solenoids<BR>
+Be sure to reset the stop switch before attempting to start another fill.<BR>
+If the Stop switch is latched, it will not allow a new fill to start.
 
-# 4.0 Installation
 
-# 5.0 Commissioning - Electrical
+# How to view the electronic Totalizers
+
+The dispenser records electronic totes for price and dollars.
+To view the electronic totes, continue pressing the parameter switch until the following display is shown:
+
+![image](4.1.11_Parameter_Litre_Tote_LA.png) 
+
+The bottom row is a continuation of the top row. For example, the above display should be read as 00310556.61.
+The side (A or B) will be shown in the unit price display.
+Dollars totals are also recorded, which can be viewed by continually pressing the parameter switch.
+
+![image](4.1.12_Parameter_Dollar_Tote.png) 
+
+The electronic totes can also be viewed by pressing the # key five times on the main display, as long as the unit is not in a transaction.
+Each tote will be shown for ten seconds before the next tote is displayed.
+
+<font size ="5">
+
+# Installation
+
+<font size ="3">
+
+# Footprint
+
+# P&ID
+
+# Electrical Schematic
+
+
+# Mechanical Installation
+
+<font size ="5">
+
+**Special Precautions:**
+
+<font size ="3">
+
+**Caution:** <BR>
+*Ensure the system design does not allow the dispenser inlet pressure to exceed its rating.*<BR>
+*The dispenser does not include any safety mechanisms to protect against excessive inlet pressure.*<BR>
+*If necessary, suitable protective devices should be fitted prior to the dispenser inlet.*
+
+**Caution:** <BR>
+*Ensure that you use the correct SAE thread on the inlet of the Filter/Check Valve and do not use thread tape.*
+
+**Note:**<BR>
+*Take all possible steps to prevent water or dirt from entering the system, both during installation and in the future.*<BR>
+*Water and dirt blocks up the pipework, which can damage seals, and stop gas from flowing and valves from operating.*
+
+**Note:**<BR>
+*At 200 bar of pressure, water freezes at 15°C in natural gas, causing ice particle contamination that may damage equipment.*<BR>
+*Make sure the pipework is clean and dry before connection.*
+
+**Note:**<BR>
+*Seals that have been damaged by moisture, methanol, impurities, dirt slag etc, are not covered by warranty.*
+
+*During installation, potential sources of water include:*
+- *Inlet gas.*
+- *Testing new inlet gas pipework with water, or allowing water to enter the pipework before making the final connections.*
+- *Pumping the storage with air.*
+- *Allowing water to enter the high-pressure gas lines during installation*
+
+*If the inlet gas is likely to be saturated, install a gas drier into the compressor inlet to ensure a dew point of –32°C at 250 bar of pressure.*
+
+**Caution:** <BR>
+*Do not use methanol as an anti-freeze. If used in the wrong concentrations, it causes freezing.*<BR>
+*It is also absorbs water, which can be more damaging than the water that was originally present*
+
+<font size ="5">
+
+**Responsibility for the Pipework installation**<BR>
+<font size ="3">
+*The **Pipework Installer** is responsible for installing all pipework to the dispenser with due diligence.*<BR>
+*Compac is not responsible for any pipework external to the dispenser.* 
+
+<font size ="5">
+
+**Mounting the Dispenser**
+
+<font size ="3">
+
+The mounting points on the dispenser differ depending on whether you are installing a Legend or a Laser.<BR> 
+Refer to the appropriate footprint drawing. 
+
+To mount the dispenser:
+1.	Make sure that the dispenser is located on a solid, horizontal foundation or plinth. 
+2.	Seal the supply pipes to prevent dirt, moisture, or water from entering during the mounting process. 
+3.	Mark out the mounting points on the foundation, using the correct footprint diagram for the model of dispenser being installed.<BR>
+Refer to the Legend or Laser footprint drawings
+4.	Secure the dispenser with 12 mm dynabolts and washers. 12 mm dynabolts have the required strength to hold the unit but up to 16 mm x 75 mm dynabolts can be used in the 20 mm footprint holes. 
+
+<font size ="5">
+
+**Attaching the Himast (Laser only)**
+
+<font size ="3">
+
+All high masts come pre-assembled with the dispenser and simply require connection.<BR>
+To attach the himast:<BR> 
+1.	Remove the stainless steel screws from the side of the dispenser.
+2.	Attach the mast using the screws, as pictured below.
+The himast gasket and stainless steel screws are fitted to the dispenser in the factory.
+
+![image](15.2.2_CNG_Laser_himast.png)
+
+
+
+
+
+
+
+<font size ="3">
+
+# Electrical Installation
+
+# Commissioning - Electrical
 
 This procedure outlines how to perform an electrical operational test before carrying out full mechanical commissioning, making sure that the dispenser is functioning correctly.<BR>
 Check for any damage that may have occurred in transit. Check all terminals, plugs, and chips to make sure that they are securely in place.<BR> 
@@ -447,7 +524,7 @@ The solenoids will switch off after 10 seconds. This is a default time-out setti
 5.	Press the stop button. The solenoids switch off and the fill ends. 
 When you release the stop button, the dispenser resets and returns to a ready state.
 
-# 6.0 Commissioning - Mechanical
+# Commissioning - Mechanical
 
 At the mechanical commissioning stage, the dispenser should not be pressurised.<BR>
 
@@ -500,14 +577,18 @@ The dispenser and hose(s) are now fully pressurised.<BR>
 14.	Complete a few fills on a test cylinder, checking for leaks or unusual operation.
 
 
-# 7.0 Dispenser settings
+# Dispenser settings
 
-# 7.0.1 Dispenser set up master list of settings
+# Compac factory default settings for Parameter and K Factor switches
 
 This table lists all the settings on the Parameter and K factor switches for CNG applications<BR>
-Where applicable, the Compac factory default settings for a new standard dual hose CNG dispenser are noted<BR>
+Where applicable, the Compac factory default settings for a standard dual hose CNG dispenser are noted<BR>
 Some settings only appear when the dispenser is configured for dual hose<BR>
 Some settings such as the Price, Pump number and K factor will need to be changed when the Dispenser is installed
+
+**Important Notes:<BR>**
+1. Highlighted Parameter and K Factor switch settings in the tables below are critical for the correct operation of the Dispenser and should not be changed unless advised by Compac.<BR> 
+2. Special CNG Dispenser variants may require differeent settings
 
 **Parameter Switch**
 
@@ -528,7 +609,7 @@ Some settings such as the Price, Pump number and K factor will need to be change
 |HCA|Heat of Compression side A||0000
 |HCb|Heat of Compression side B|dual hose only|0000|
 |b|LCD dimming||0000
-|dS|Slave display configuration||0003
+|dS|Slave display configuration||**0002** - single hose or **0003** - dual hose
 |dC|not applicable for CNG||00000
 |dp|not applicable for CNG||0000
 |A|not applicable for CNG||1.0|
@@ -541,8 +622,8 @@ Some settings such as the Price, Pump number and K factor will need to be change
 **K factor switch**
 |Setting|Description|Single or dual hose|Factory default settings|
 |-------|-----------|-------------------|---------------|
-|C-A|Dispenser setting side A||0000264| 
-|C-B|Dispenser setting side B|dual hose only|0000264|
+|C-A|Dispenser setting side A||**0000264**| 
+|C-B|Dispenser setting side B|dual hose only|**0000264**|
 |Id-A|Meter side A ID||
 |Id-B|Meter side B ID|dual hose only|
 |E-A|Meter side A temperature||
@@ -551,14 +632,14 @@ Some settings such as the Price, Pump number and K factor will need to be change
 |DIS-B|Density side B|dual hose only |0001.0
 |LdA|||0|
 |Hose-b|||0.00|
-|Disp|Display settings||0033220
+|Disp|Display settings||**0033220**
 |FpA|Target fill pressure side A||200|
 |Fpb|Target fill pressure side B|dual hose only|200|
 |hPA|High pressure cutoff side A||200
 |hPb|High pressure cutoff side B|dual hose only|200
 |OPA|Overfill pressure cutoff side A||300|
 |OPA|Overfill pressure cutoff side B|dual hose only|300
-|Cn9 C|CNG specific settings||1100315|
+|Cn9 C|CNG specific settings||**1100315**|
 |uALu tA|||0.00|
 |uALu tb|||0.00|
 |Cn9 r9n|||0000|
@@ -574,7 +655,7 @@ Some settings such as the Price, Pump number and K factor will need to be change
 |9b|Maximum Flow side B|dual hose only||
 |FA|K factor side A||1.0000|
 |Fb|K factor side B|dual hose only|1.0000|
-|C|Configuration code||0000602|
+|C|Configuration code||**0000601** - Single hose or **0000602** - Dual hose|
 |cc|comms protocol||0011(Compac) or 0013 (Gilbarco)|
 |nb COn5|not applicable||000|
 |SdA|not applicable||000|
@@ -593,7 +674,7 @@ Some settings such as the Price, Pump number and K factor will need to be change
 <BR>
 
 
-# 7.1 Parameter Switch
+# Parameter Switch
 
 The Parameter switch is located on the K factor board behind the main display and allows you to adjust the unit price, hose number, Pump settings high low cut off and display setting.<BR>
 
@@ -626,7 +707,7 @@ Electronic Totes|	LA **** or dA ****|L****.**
 ||Lb **** or dA ****|d****.**
 
 
-# 7.1.1 Software Version<BR>
+# Software Version<BR>
 
 Pressing the parameter switch once will show the software version. 
 
@@ -634,7 +715,7 @@ Pressing the parameter switch once will show the software version.
 
 The dispenser will then run through a segment test.
 
-# 7.1.2 Pump Number PnA <BR>
+# Pump Number PnA <BR>
 
 If the parameter switch is continually depressed, the following menu to change the pump number will appear. <BR>
 Each side must be numbered between 1-99.
@@ -644,9 +725,9 @@ See Using the Dispenser Menus to edit these settings. Use the procedure for both
 
 ![image](4.1.2_Parameter_pump_number_PnA.png)
 
-# 7.1.3 Current Pressure 
+# Current Pressure 
 
-# 7.1.4 Standalone setting bA
+# Standalone setting bA
 
 The bA setting is where you can set the dispenser in to standalone mode.<BR>
 Standalone mode means that the dispenser doesn’t communicate to a controller or POS.<BR>
@@ -657,7 +738,7 @@ If the dispenser is in authorisation mode the dispenser will not start even if t
 
 ![image](15.8.2_CNG_bA.png) <BR>
 
-# 7.1.5 Unit Price PrA
+# Unit Price PrA
 
 The unit price (PA) is used to calculate the total value of the quantity dispensed.<BR>
 The unit price can be different on each side of a dual hose dispenser.<BR>
@@ -678,7 +759,7 @@ If you want to pass over a setting without changing any digits, keep pressing an
 
 Let the menu time out so that the value and quantity amounts are displayed.
 
-# 7.1.6 Minimum Flow Rate LFA 
+# Minimum Flow Rate LFA 
 
 The minimum flow rate (LFA and LFb) is the low flow cut-off at the end of the fill.<BR> 
 LFA is the minimum flow rate of side A of the dispenser.<BR>
@@ -702,7 +783,7 @@ Let the menu time out so that the value and quantity amounts are displayed.
 
 ![image](4.1.6_Parameter_Low_Flow-Cut_LFA.png)
 
-# 7.1.7 Maximum Flow Rate HFA
+# Maximum Flow Rate HFA
 
 The maximum flow rate (HFA and HFb) is the high flow cut-off for when the flow through the dispenser is too high.<BR>
 
@@ -729,7 +810,7 @@ Let the menu time out so that the value and quantity amounts are displayed.
 
 ![image](4.1.7_Parameter_High_Flow_Cut_HFA.png)
 
-# 7.1.7 Changing the b Setting
+# Changing the b Setting
 The b setting is currently only used for LCD dimming. Set the b configuration code as desired.
 
 |	Setting       |Digit             |    Function                                             |
@@ -740,7 +821,7 @@ The b setting is currently only used for LCD dimming. Set the b configuration co
 ![image](15.8.3_CNG-b.png)
 
 
-# 7.1.8 Heat of Compression HCA
+# Heat of Compression HCA
 
 This can be set to allow for the increased temperature in the tank due to heat of compression.<BR>
 
@@ -748,7 +829,7 @@ In low flow car filling applications, this may not be required.<BR>
 
 In high flow applications such as filling Buses and trucks, this would typically be set to approximately 30 degrees
 
-# 7.1.9 b setting
+# b setting
 
 The b setting is currently only used for LCD dimming. Set the b configuration code as required.
 
@@ -762,7 +843,7 @@ The b setting is currently only used for LCD dimming. Set the b configuration co
 |       |4th digit  |**not used**                  |
 
 
-# 7.1.10 Slave Display configuration dS
+# Slave Display configuration dS
 
 Slave displays are the displays that are additional to the K-factor board display.<BR>
 You can have up to 4 slave displays connected to one C5000.<BR>
@@ -829,7 +910,7 @@ Note: Each digit can have 4 different values, each value has a different meaning
 
 ![image](15.8.4_CNG_slave.png)
 
-# 7.1.11 Custom Display Configuration dC
+# Custom Display Configuration dC
 
 The custom display configuration can be used to show additional information on the unit price display.<BR>
 The additional information that can be shown includes the density, temperature, flowrate, and reset batch.<BR>
@@ -846,31 +927,16 @@ For example, the following code would enable temperature and flowrate to be show
 
 ![image](4.1.9_Parameter_Custom_Display_dc.png)
 
-# 7.1.12 Custom Display configuration dP
+# Custom Display configuration dP
 
 For CNG Dispensers, leave this set to 0000
 
-# 7.1.13 Custom Display configuration du
+# Custom Display configuration du
 
 For CNG Dispensers, leave this set to 0000
 
-# 7.1.14 Electronic Totalizers
 
-The dispenser records electronic totes for price and dollars.
-To view the electronic totes, continue pressing the parameter switch until the following display is shown:
-
-![image](4.1.11_Parameter_Litre_Tote_LA.png) 
-
-The bottom row is a continuation of the top row. For example, the above display should be read as 00310556.61.
-The side (A or B) will be shown in the unit price display.
-Dollars totals are also recorded, which can be viewed by continually pressing the parameter switch.
-
-![image](4.1.12_Parameter_Dollar_Tote.png) 
-
-The electronic totes can also be viewed by pressing the # key five times on the main display, as long as the unit is not in a transaction.
-Each tote will be shown for ten seconds before the next tote is displayed.
-
-# 7.2 K-Factor Switch
+# K-Factor Switch
 
 The K-Factor switch is located on the C5000 K-factor board. It is used to access and set up options on the dispenser. 
 
@@ -911,7 +977,7 @@ Information on these settings and how to change them can be found on the followi
 
 <BR>
 
-# 7.2.1 Dispenser settings C-A 
+# Dispenser settings C-A 
 
 C-A and C-B are used to change the dispenser settings including the meter type, variant and minimum delivery.
 To get to the C-A and C-B, press the K-Factor switch once while the dispenser is in an idle state.
@@ -936,7 +1002,7 @@ The menu shown is for side A – if side B is required, continue depressing the 
 
 
 
-# 7.2.2 Meter ID id-A 
+# Meter ID id-A 
 
 All KG100 meters have a specific ID which must match the ID recorded in the dispenser settings.<BR>
 This is a 6-digit number which can be found on the meter.
@@ -948,7 +1014,7 @@ To set the meter id Each press of the K-Factor switch passes you over a digit, m
 Holding the switch down for more than a second changes whichever digit is currently displayed.<bR>
 If you want to pass over a setting without changing any digits, keep pressing and releasing the switch.
 
-# 7.2.3 Meter Temperature Calibration E-A 
+# Meter Temperature Calibration E-A 
 
 The temperature calibration can be used to adjust the temperature being retrieved from the meter, if this is not the actual temperature of the product being dispensed.<BR>
 The actual temperature of product being dispensed should be entered in this menu.<BR>
@@ -956,7 +1022,7 @@ This will be used to adjust new temperatures returned from the meter.
 
 ![image]
 
-# 7.2.4 Meter Density Calibration dIS-A
+# Meter Density Calibration dIS-A
 
 The density calibration can be used to adjust the density being retrieved from the meter, if this is not the actual density of the product being dispensed.<BR> 
 The actual density of product at 15 °C being dispensed should be entered in this menu. This will be used to adjust new densities returned from the meter.
@@ -964,11 +1030,11 @@ The actual density of product at 15 °C being dispensed should be entered in thi
 ![image]
 
 
-# 7.2.5 LdA
+# LdA
 
-# 7.2.6 Hose-b
+# Hose-b
 
-# 7.2.7 Display settings Disp
+# Display settings Disp
 
 The "DISP" setting is a 7 digit configuration code that is used to select what to display on the upper, lower and price displays, along with the DP (Decimal Point) when configured as a CNG dispenser.
 
@@ -996,7 +1062,7 @@ The Decimal Point may need to be changed to suit the market
 |7th Digit         |**Not currenty used for CNG**|                     | 
 
 
-# 7.2.8 Target fill pressure FPA
+# Target fill pressure FPA
 
 The target fill pressure is the pressure that the dispenser will fill the tank to.<BR>
 The dispenser will use the start fill pressure and the flow rate throughout the fill the dynamically work out the pressure in the tank.<BR>
@@ -1004,17 +1070,17 @@ When the dispenser pressure reaches this the fill will end.
 
 ![image]
 
-# 7.2.9 hPA
+# hPA
 
 
-# 7.2.10 Overfill pressure OPA
+# Overfill pressure OPA
 
 The Overfill pressure is the pressure that the dispenser will end the fill at.<BR>
 This setting is used with the **deb** setting(time is seconds over the overfill pressure) to adjust the final fill pressure.
 
 ![image]
 
-# 7.2.11 CNG setting cn9 C
+# CNG setting cn9 C
 
 |Digit     |Function               |Options              |
 |----------|-----------------------|---------------------|
@@ -1043,15 +1109,15 @@ This setting is used with the **deb** setting(time is seconds over the overfill 
 |          |                       | 4 = elec advanced  |
 |          |                       | 5 = elec pinnacle  |     
 
-# 7.2.12 uALu tA
+# uALu tA
 
-# 7.2.13 CNG Region Cn9r9n
+# CNG Region Cn9r9n
 
 The "CNG-RGN" setting is a 4 digit config code that is used to apply region-specific settings.
 
 The factory default setting is 0000
 
-# 7.2.14 Density Factor dSF
+# Density Factor dSF
 
 The density factor (d5F) is used to set the format of the quantity that is displayed.<BR>
 For KG, a density factor of 1.000 is used. For other units of measure, different density factors are required.
@@ -1066,27 +1132,27 @@ In this case the display will show the measured quantity in kg
 3. When another unit of measure is required, the density factor should be set to the ratio between the required unit of measure and kgs.<BR>
 In this case the display will show the measured quantity (kg) / density factor (unit of measure/kg)
 
-# 7.2.15 Ambient Temperature E-Anb
+# Ambient Temperature E-Anb
 
-# 7.2.16 Low Pressure point calibration uA1L
+# Low Pressure point calibration uA1L
 
-# 7.2.17 Low Pressure point calibration ub1L
+# Low Pressure point calibration ub1L
 
-# 7.2.18 Low Pressure point calibration uA1H
+# Low Pressure point calibration uA1H
 
-# 7.2.19 Low Pressure point calibration ub1H
+# Low Pressure point calibration ub1H
 
-# 7.2.20 Overfill time deb
+# Overfill time deb
 
-# 7.2.21 SdEL
+# SdEL
 
-# 7.2.22 9A 
+# 9A 
 
-# 7.2.23 K Factor FA
+# K Factor FA
 
-# 7.2.24 C Configuration C
+# C Configuration C
 
-# 7.2.25 Comms protocol cc
+# Comms protocol cc
 
 Use the following table to setup COMMS as required.
 
@@ -1111,41 +1177,41 @@ Use the following table to setup COMMS as required.
 Change the Protocol and the mode to match the controller’s settings. Channel 1 is the default channel for dispensers (channel number should always match the with the comms board terminal block used).
 E.g. CC = 0113  Gilbarco on Channel 1, 5 Digit mode
 
-# 7.2.26 nbC0n5
+# nbC0n5
 
 Not applicable to CNG. Factory default setting is **000** <BR>
 Do not change
 
-# 7.2.27 Sd A
+# Sd A
 
 Not applicable to CNG. Factory default setting is **000** <BR>
 Do not change
 
-# 7.2.28 PcutA
+# PcutA
 
 Not applicable to CNG. Factory default setting is **0.00** <BR>
 Do not change
 
-# 7.2.29 Pr1A
+# Pr1A
 
 Not applicable to CNG. Factory default setting is **0.00** <BR>
 Do not change
 
-# 7.2.30 PrHA
+# PrHA
 
 Not applicable to CNG. Factory default setting is **0.00** <BR>
 Do not change
 
-# 7.2.31 nA
+# nA
 
 Not applicable to CNG. Factory default setting is **000** <BR>
 Do not change
 
-# 7.2.32 GPIO setting 9pi0
+# GPIO setting 9pi0
 
 This is only used for Triscan type Pulse applications with a GPIO board
 
-# 7.2.33 GPIO Pu setting 9pi0 Pu
+# GPIO Pu setting 9pi0 Pu
 
 This is only used for Triscan type Pulse applications with a GPIO board
 
@@ -1160,15 +1226,15 @@ This is only used for Triscan type Pulse applications with a GPIO board
 
 
 
-# 9.0 Servicing
+# Servicing
 
-# 9.1 Degassing the Dispenser
+# Degassing the Dispenser
 
-# 9.2 Scheduled Servicing
+# Scheduled Servicing
 
 <BR>
 
-# 9.3 Checking Dispenser operation
+# Checking Dispenser operation
 
 To check that the dispenser is operating correctly:
 1.	Fill two gas bottles.
@@ -1179,14 +1245,14 @@ To check that the dispenser is operating correctly:
 
 <BR>
 
-# 9.4 Checking that the Solenoid is sealing
+# Checking that the Solenoid is sealing
 
 -	De-gas the hose by opening the 3 way valve. 
 -	When the hose is empty check that the flow has stopped. If the flow does not stop, the seals in the final stage solenoid will need to be replaced.
 
 <BR>
 
-# 9.5 Checking the Regulator
+# Checking the Regulator
 
 Before you start, make sure you have: 
 An 8mm hex key
@@ -1210,7 +1276,7 @@ If the pressure on the gauge does not remain stable, the regulator valve seal is
 
 <BR>
 
-# 9.6 Checking the Over Pressure cut off operation
+# Checking the Over Pressure cut off operation
 
 Checking the Over-Pressure Operation :<BR>
 
@@ -1246,7 +1312,7 @@ If bubbles form, there is a leak with that assembly or fitting. The fitting may 
 -	To remedy a leak, refer to the appropriate section, depending on the leak is location.  
 -	After checking for leaks, wipe any excess water off the dispenser to prevent corrosion.
 
-# 9.7.1 Checking the Refuelling Hose for Leaks
+# Checking the Refuelling Hose for Leaks
 Before you start, make sure you have:
 -	Soapy water
 
@@ -1262,7 +1328,7 @@ Replace the hose if it is damaged or leaking.
 
 <BR>
 
-# 9.8 Checking Isolation Ball Valve operation
+# Checking Isolation Ball Valve operation
 
 Before you start, make sure you have: 
 -	Soapy water
@@ -1281,7 +1347,7 @@ For servicing refer to Isolation Valve Seal Replacement.
 
 <BR>
 
-# 9.9 Checking the 3way valve operation  
+# Checking the 3way valve operation  
 
 Before you start, make sure you have: 
 -	Soapy water
@@ -1299,7 +1365,7 @@ If bubbles form, there is a leak, in which case you should replace the three-way
 
 <BR>
 
-# 9.10 Draining the Filter
+# Draining the Filter
 
 Before you start, make sure you have:
 -	A 3/16" hex key
@@ -1313,7 +1379,7 @@ To drain the coalescing filter:
 
 **NOTE:** Make sure you dispose of any fluids responsibly.
 
-# 9.10.1 Filter Element Replacement
+# Filter Element Replacement
 The coalescing filters are designed to trap dirt, moisture, oil, and other debris that may damage the valve seals.
 Before you start, make sure you have:
 -	A seal kit - Part number FC-FIL-0001
@@ -1340,7 +1406,7 @@ To install the new coalescing filter:
 
 <BR>
 
-# 9.11 Solenoid Valve Seal replacement
+# Solenoid Valve Seal replacement
 
 These instructions refer to the current Compac S2-350 solenoid valve. The solenoids are available in several types<BR>
 Standard and low temperature. Always quote the dispenser serial number when ordering parts and check the model number on the valve body before installation.
@@ -1408,7 +1474,7 @@ To install new solenoid valve seals:
 
 <BR>
 
-# 9.12 Solenoid Coil replacement
+# Solenoid Coil replacement
 
 Before you start, make sure you have: 
 -	Replacement solenoid coil FC-COIL-0005 (Compac S2-350).
@@ -1439,7 +1505,7 @@ If the O-ring is damaged and needs replacing, replace it with an O-ring of the s
 
 <BR>
 
-# 9.13 Complete Solenoid replacement
+# Complete Solenoid replacement
 
 These instructions refer to the current Compac S2-350 solenoid valve. This replaces all previous solenoids.
 Before you start, make sure you have: 
@@ -1466,7 +1532,7 @@ To replace the solenoid valve:
 
 <BR>
 
-# 9.14 Regulator Valve Seal replacement
+# Regulator Valve Seal replacement
 
 Before you start, make sure you have: 
 - A regulator seal kit - Part Number FC-SK-0002
@@ -1517,7 +1583,7 @@ Check the setting and sealing of the regulator for correct pressure.
 
 <BR>
 
-# 9.15 Isolation Valve Seal replacement
+# Isolation Valve Seal replacement
  
 **NOTE:** Please make sure you identify the valve before disassembling it to make sure you have the correct seal kit available. <BR>
 
@@ -1562,20 +1628,20 @@ To replace the isolation valve seals:<BR>
 
 <BR>
 
-# 9.16 Bleed Valve Replacement
+# Bleed Valve Replacement
 The bleed valve seldom gives problems and is not serviceable.<BR>
 
 For a replacement valve and instructions if required, contact your Compac service agent with your Model and Serial numbers.
 
 <BR>
 
-# 9.17 Pressure Relief Valve Replacement
+# Pressure Relief Valve Replacement
 The pressure relief valve seldom gives problems and is not serviceable. <BR>
 For a replacement valve and instructions if required, contact your Compac service agent with your Model and Serial numbers.
 
 <BR>
 
-# 9.18 KG100 Meter Replacement
+# KG100 Meter Replacement
 
 To remove the meter:
 -	Shut off gas supply and degas the meter.
@@ -1599,7 +1665,7 @@ To replace the meter:
 
 <BR>
 
-# 9.19 Refuelling Hose Replacement
+# Refuelling Hose Replacement
 
 To remove the refuelling hose:
 -	De-gas the dispenser.
@@ -1612,7 +1678,7 @@ To install the new refuelling hose:
 -	Re-gas the dispenser and push the Start button to fill the new hose assembly with gas.
 -	Check all hose connections for leaks by applying soapy water mixture and looking for bubbles.
 
-# 9.20 Power Supply Fuse Replacement
+# Power Supply Fuse Replacement
 
 **NOTE:** There are three fuses used in the C5000 Flame proof box.<BR>
 Before you start, make sure you have the following fuses with these ratings:<BR>
@@ -1650,7 +1716,7 @@ If the O-ring is damaged and needs replacing, replace it with an O-ring of the s
 
 <BR>
 
-# 9.21 Power Supply Replacement
+# Power Supply Replacement
 Before you start, obtain the following replacement parts 
 -	Replacement Power Supply part number F-CP-C5K-PS
 To remove the C5000 Power Supply:
@@ -1680,7 +1746,7 @@ To install the new C5000 power supply:
 
 **NOTE:** It should not be necessary to recalibrate the dispenser. However, in some locations, this may be legally required as per the Calibrate the Meter section.
 
-# 9.22 Processor Board Replacement
+# Processor Board Replacement
 
 Before you start, obtain the following replacement parts 
 -	Replacement C5000 Processor part number **F-CP-C5K-PROCES**
@@ -1714,7 +1780,7 @@ To install the new C5000 processor board:
 
 **NOTE:** It necessary to recalibrate the dispenser.
 
-# 9.23 Temperature Pressure Board Replacement 
+# Temperature Pressure Board Replacement 
 
 Before you start, obtain the following replacement parts<BR>
 
@@ -1739,7 +1805,7 @@ To install the new temperature pressure board:
 
 **NOTE:** It should not be necessary to re-calibrate the dispenser unless a pressure transducer or temperature probe needs to be replaced.
 
-# 9.24 Dispenser Software Upgrade or Replacement
+# Dispenser Software Upgrade or Replacement
 You can upgrade the dispenser software via USB Stick. Make sure the USB stick is formatted as FAT32 and has the new dispenser software loaded on it.
 
 **CAUTION:** Before working on the dispenser electronics, take basic anti-static precautions by wearing a wristband with an earth strap.<BR>
@@ -1749,28 +1815,30 @@ To record set-up data and tote information:
 -	Record all the set-up data by accessing the Parameter switch and the K-Factor switch. Refer to Parameter Switch Settings and K-Factor Switch Settings to obtain this information.
 
 The following data is required from the Parameter switch :
-	Dispenser pump price.
-	Dispenser pump number.
-	Dispenser Setting
-	Software Program number, if you are upgrading to a new version. 
+- Dispenser pump price.
+- Dispenser pump number.
+- Dispenser Setting
+- Software Program number, if you are upgrading to a new version. 
 
 The following data is required from the K-Factor switch:
-	The K-Factor. There is a value for side A and side B in dual hose dispensers.
-	Configuration Code C.
-	The Density Factor.
+- The K-Factor. There is a value for side A and side B in dual hose dispensers.
+- Configuration Code C.
+- The Density Factor.
 
--	Record the tote information by pressing the nozzle switch or start button quickly five times
+-	Record the tote information by pressing the nozzle switch or start button quickly five times<BR>
  
-To install the new C5000 software
+
+**To install the new C5000 software:**
+
 -	Switch off the power supply to the dispenser.
 
-**DANGER:** Never remove any electrical components without first switching off the power to the dispenser. Failure to turn off the power could result in an electric shock.
+**DANGER:** *Never remove any electrical components without first switching off the power to the dispenser. Failure to turn off the power could result in an electric shock.*
 
 -	Remove the flameproof box lid to gain access to the C5000 Processor board.
 -	Install the USB stick for the software that you want to install. If there is a coms or GPIO card installed on the C5000 processor board, you might have to remove it.
 -	Reinstalled the lid on the flameproof box
 
-**DANGER:** Before replacing the lid on the flameproof box, make sure that the O-ring is not damaged, and is seated properly in its groove. If the O-ring is damaged and needs replacing, replace it with an O-ring of the same size and specification (**176 N70**). 
+**DANGER:** *Before replacing the lid on the flameproof box, make sure that the O-ring is not damaged, and is seated properly in its groove. If the O-ring is damaged and needs replacing, replace it with an O-ring of the same size and specification (**176 N70**).* 
 
 -	Switch on the power supply to the dispenser.
 -	The Display will display hold. The display will change from hold to calib, this mean that the software has been upgraded.
@@ -1779,9 +1847,9 @@ To install the new C5000 software
  
 <BR>
 
-# 10.0 Dispenser Calibration
+# Dispenser Calibration
 
-# 10.1 Meter Calibration
+# Meter Calibration
 
 Calibrating the meter involves:<BR>
 
@@ -1851,7 +1919,7 @@ To carry out the Calibration Test Fill Procedure Method 2:
 
 If the results are not within 0.5% of each other, you will need to change the calibration, as per the Calculate and Set the New K-Factor section above.
 
-# 10.2 Pressure Transducer Calibration 
+# Pressure Transducer Calibration 
 
 Calibrating the dispenser pressure transducers is done by setting the Pressure probe calibration points.<BR>
 The following procedure is how to set these points.
@@ -1872,7 +1940,7 @@ To set pressure probe calibration points:<BR>
 -	Set the uA1h (high pressure probe 1 calibration point) to 200. If there are 2 pressure transducers per side set Ua2h (high pressure probe 2 calibration point) as well
 -	Check current calibrated pressure is the same as the Pressure gauge 
 
-# 10.3 Ambient Temperature Sensor Calibration
+# Ambient Temperature Sensor Calibration
 
 Calibrating the Ambient Temperature Sensor involves:
 -	Comparing the dispensers stated temperature to the actual temperature. 
@@ -2256,6 +2324,32 @@ The following Compac MODBUS timing diagram specifies the Start Interval Time
 
 ![image](15.10.6_CNG_modbus_timing.png)
 
+
+# Spare Parts
+
+When ordering spare parts, please quote the serial number of the Dispenser
+
+C5K Processor Board
+C5K Powers Supply Board
+C5K Comms Board
+C5K K Factor board
+C5K Slave Display board
+C5K TP Slave
+KG100 Mass FLow Meter
+
+
+
+|Seal kits for -25C rated C5K CNG Dispensers|Compac part number|
+|-----------------------------------|------------------|
+|Filter                             |F                 | 
+|Solenoid Seal Kit                  |F                 |                 
+|Regulator Seal kit                 |F                 |
+
+|Seal kits for -40C rated C5K CNG Dispensers|Compac part number|
+|-----------------------------------|------------------|
+|Filter                             |F                 | 
+|Solenoid Seal Kit                  |F                 |                 
+|Regulator Seal kit                 |F                 |
 
 
 

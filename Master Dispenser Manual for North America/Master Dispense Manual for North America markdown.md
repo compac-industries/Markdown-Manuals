@@ -7,7 +7,7 @@
 
 <font size ="3">
 
-Updated 10 November, 2026
+Updated 11 November, 2026
 
 <font size ="65">
 
@@ -62,7 +62,7 @@ Compac Industries Limited reserves the right to revise or change product specifi
 This publication describes the state of the product at the time of publication and may not reflect the product at all times in the past or in the future.
 
 **Manufactured by:**<BR>
-Compac Laser and Master Dispensers are designed and manufactured by Compac Industries Limited<BR>
+Compac Master Dispensers are designed and manufactured by Compac Industries Limited<BR>
 52 Walls Road, Penrose, Auckland 1061, New Zealand<BR>
 P.O. Box 12-417, Penrose, Auckland 1641, New Zealand<BR>
 Phone: + 64 9 579 2094<BR>
@@ -80,6 +80,28 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="3">
 
+<font size ="6">
+
+[**OPERATING INSTRUCTIONS**](#operating-instructions)
+
+<font size ="3">
+
+
+<font size ="6">
+
+[**USER MAINTENANCE INSTRUCTIONS**](#user-maintenance-instructions)
+
+
+
+<font size ="3">
+
+[Cleaning the Dispenser](#cleaning-the-dispenser)
+
+<font size ="3">
+
+[General Maintenance and Inspection Schedule](#general-maintenance-and-inspection-schedule)
+
+
 [GROUNDING INSTRUCTIONS](#grounding-instructions)
 
 [IMPORTANT SAFETY INSTRUCTIONS](#important-safety-instructions)
@@ -96,41 +118,35 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 
 
-<font size ="6">
 
-[**INSTALLATION**](#installation)
+
+
 
 <font size ="3">
 
-
 <font size ="6">
-
-[**OPERATION**](#operation)
-
-<font size ="3">
-
-
-<font size ="6">
-
-[**MAINTENANCE**](#maintenance)
-
-<font size ="5">
-
-[**Product Identification**](#product-identification)
-
-<font size ="3">
-
-<font size ="5">
 
 [**Installation**](#installation)
 
 <font size ="3">
+
+[**Footprint drawings**](#footprint-drawings)
+
+
+
+
+[**Product Identification**](#product-identification)
+
+
+
 
 [Static Electricity Precautions](#static-electricity-precautions)
 
 [Pre-installation Check](#pre-installation-check)
 
 [Procedures](#procedures) 
+
+[Inlet and Outlet sizes and threads](#inlet-and-outlet-sizes-and-threads)
 
 [Suction line Check Valves](#suction-line-check-valves)
 
@@ -275,11 +291,123 @@ Please observe the following electrical precautions to aviod electric shock:<BR>
 - Always take basic anti-static precautions when working on the electronics, i.e., wearing a wristband with an earth strap. 
  
 
+# **OPERATING INSTRUCTIONS**
+
+Fuel rating
+the dispenser is not to be changed from its original fuel rating.<BR>
+For example, if the dispenser is installed and used for gasoline/ethanol blends such as E10, the dispenser shall not be changed to other ethanol blends at a later date of which it is not rated.
+
+Operating the Dispenser.
+
+
+
+Viewing the Totalizers
+
+To viw
+
+
+
+# **USER MAINTENANCE INSTRUCTIONS**
+
+# CONSIGNES D’ENTRETIEN POUR L’UTILISATEUR 
+
+# Cleaning the Dispenser
+
+The exterior panles of the Compac Master Dispenser are designed to last for a long time if kept claen from dirt and fuel.
+Use only soap and water to clean the powder-coat finish on the exterionr of the Dispenser
+Do not use harsh abrasives or solvents and these will damage the powder-coating
+
+# General Maintenance and Inspection Schedule
+
+**Routine Checks (Daily / Weekly / Monthly)**<BR>
+Physical Inspection:
+1. Outer panels - Inspect the outer panels for physical damage or corrosion.
+2. LCD displays - check that all diply digits are showing correctly
+3. Nozzle switch. Check that fill starts and stops when Nozzle is lifted and stowed in the nozzle holder.
+4. Hoses. Visually check for cracks or damage to the hoses (as well as nozzles and breakaways.) Any defects should be fixed immediately to prevent a hose bursting and causing a spill. 
+
+**Biannual / Annual Service**
+
+1. Check / replace filter .The life of the filter will depend on how clean the product and tanks are. Check and replace as required 
+
+2. Hoses. Check for deterioration and pleace if any signs or cracking or damage
+
+3. Check that flow stops at the exact amount without ovverunning which may indicate servicing / replacement of the solenoid vavle is required 
+
+4. Calibration. The Dispenser must be calibrated as per local regulations by a certifed and approved Service Agent at prescribed intervals. Refer to Calibration section for detailed instructions if re-calibration is required.   
+ 
+**Lubrication** 
+
+None of the internal parts of the Disepnser require lubrication.
+The Compac Flow Meter has PEEK bushes which are desinged for long service life without lubrication
+
+Lubrication of the nozzle switch may be required if found to be sticking. 
+
+**Adjustments.**
+Once the Dispenser has been successfully commissioned, no adjustments should be required apart from the calibration of the Dispenser as carried out as part of the maintenance schedule.
+There are no adjustments available to the operator
+
+**Replacement parts.**
+Any fluid confining parts within the Dispenser such as the Flow Meter and Solenoid shall be replaced only with identical parts which are available form Compac.    
+
 <font size ="5">
 
 # **INSTALLATION**
 
 <font size ="3">
+
+# Footprint drawings
+
+
+Footprint drawings provide critcal information for installing the Compac Master Dispenser including the following.<BR>
+
+- Dispenser dimensions and layout
+- Mounting holes size and positon for bolting down the Dispenser
+- Inlet size, type and position
+- Outlet size, type and position
+- Any special requirements specific to that model
+
+The relevant Footprint drawing for the model that is being installing should be downloaded from the Compac Website wwww.compac.co.nz<BR>
+Downloading from the Website will ensure that the latest revision of the footprint drawing is used
+
+Model Number|Footprint drawing number 
+------------|-----------------------
+MA30S|
+MMA30S|
+MMA30-40S|
+MMA30-40SQ|
+MMA30-80S|
+MMA30-80SQ|
+MMA30-160S|
+MMA30-160SQ|
+MMA30-400S|
+MMA30-400SQ|
+MR400S|
+MMR400S|
+MMR400-40S|
+MMR400-80S|
+MMR400-160S|
+MR800S|
+MR160S|
+MMR160S|
+MMR160-40S|
+MMR160-40SQ|
+MMR160-80S|
+MMR160-80SQ|
+MR80S|
+MMR80S|
+MMR80SQ
+MMR80-40S|
+MMR80-40SQ|
+MR40S| 
+MMR40S|
+MMR40SQ|
+
+
+
+
+
+
 
 
 # Static Electricity Precautions
@@ -301,6 +429,13 @@ a.	Sumps must be provided at all dispenser installations with secondary containm
 b.	At all sites with sumps, dispensers must be installed with a liquid level detection device fitted in the sump that will raise an alarm if liquid is detected in the base of the sump.<BR>
 c.	All Compac Master dispensers at automotive sites must have a safe break device installed in the delivery hose.<BR>
 d.	External pump systems required to have an automatic emergency shut-off device installed at the base of each dispenser and it must be activated if the dispenser is knocked over or pulled from its mount.<BR>
+
+
+# Inlet and Outlet sizes and threads
+
+These are specified on the Footprint drawing
+
+The correct footprint for the Master Dispenser that is being installed can be downloaded from the Compac Website
 
 # Suction line Check Valves
 
@@ -568,6 +703,32 @@ Both the Parameter switch and K-Factor switch are found on the K-Factor board. M
 
 ![image](1.5.4_Terminals_MMA30-160S,LLA30-160S.png)
 
+# MMA30-400S, MMA30-400SQ
+
+<BR>
+
+# MR400S, MMR400S
+
+![image](1.6.1_Terminals_MR400S,L400S.png)
+<BR>
+
+# MMR400-40S, MMR400-80S 
+
+![image](1.6.3_Terminals_MMR400-80S.png)
+
+<BR>
+
+# MMR400-160S
+
+![image](1.6.4_Terminals_MMR400_160S.png)
+
+<BR>
+
+# MR800S
+
+![image](17.1.1_MR800S_schematic.png)
+
+<BR>
 
 # Setting up the C5000
 
@@ -884,31 +1045,6 @@ Note: This is a complete list of all the available END OF SALE Indicators and co
 |                             | 18                 | The Displays are not paired 
 |                             | 30                 | Controller initiated stop 
 **DENSITY**                      | 35                 | The Density was out of range 
-
-
-<font size ="5">
-
-# **OPERATION**
-
-<font size ="3">
-
-
-<BR>
-
-<font size ="5">
-
-# **MAINTENANCE**
-
-<font size ="3">
-
-
-
-
-
-
-
-
-
 
 
 
