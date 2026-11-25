@@ -10,7 +10,7 @@ Installation and Service Manual
 
 <font size="3">
 
-Updated 18 November 2026
+Updated 25 November 2026
 
 <font size ="65">
 
@@ -205,11 +205,25 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 [Low Pressure point calibration **uA1L**](#low-pressure-point-calibration-ua1l)
 
-[Low Pressure point calibration **ub1L**](#low-pressure-point-calibration-ub1l)
+[High Pressure point calibration **uA1H**](#high-pressure-point-calibration-ua1h)
 
-[Low Pressure point calibration **uA1H**](#low-pressure-point-calibration-ua1h)
+[Low Pressure point calibration **uB1L**](#low-pressure-point-calibration-ub1l)
 
-[Low Pressure point calibration **ub1H**](#low-pressure-point-calibration-ub1h)
+[High Pressure point calibration **uB1H**](#high-pressure-point-calibration-ub1h)
+
+[Low Pressure point calibration **uA2L**](#low-pressure-point-calibration-ua2l)
+
+[High Pressure point calibration **uA2H**](#high-pressure-point-calibration-ua2h)
+
+[Low Pressure point calibration **uB2L**](#low-pressure-point-calibration-ub2l)
+
+[High Pressure point calibration **uB2H**](#high-pressure-point-calibration-ub2h)
+
+
+
+
+
+
 
 [Overfill time **deb**](#overfill-time-deb)
 
@@ -221,7 +235,7 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 [C Configuration **C**](#c-configuration-c)
 
-[Comms protocol **cc**](#comms-protocol-cc)
+[Comms protocol including enable MODBUS **CC**](#comms-protocol-including-enable-modbus-cc)
 
 [**nbC0n5**](#nbc0n5)
 
@@ -305,7 +319,7 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 [Meter Calibration](#meter-calibration)
 
-[Pressure Transducer Calibration](#pressure-transducer-calibration) 
+[Pressure Probe Calibration](#pressure-probe-calibration) 
 
 [Ambient Temperature Sensor Calibration](#ambient-temperature-sensor-calibration)
 
@@ -315,6 +329,30 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 [**Spare Parts**](#spare-parts)
 
 <font size ="3">
+
+<font size ="5">
+
+[**Troubleshooting**](#troubleshooting)
+
+<font size ="3">
+
+[End of Sale Indicators](#end-of-sale-indicators)
+
+[Error Codes](#error-codes)
+
+<font size ="5">
+
+[**MODBUS**](#modbus)
+
+<font size ="3">
+
+[How to enable MODBUS](#how-to-enable-modbus)
+
+[How to connect MODBUS to the C5K](#how-to-connect-modbus-to-the-c5k)
+
+[MODBUS Registers](#modbus-registers)
+
+[Compac MODBUS timing diagram](#compac-modbus-timing-diagram)
 
 <BR> 
 
@@ -406,7 +444,14 @@ Each tote will be shown for ten seconds before the next tote is displayed.
 
 # P&ID
 
+![image](15.2.3_CNG_PandID.png)
+
 # Electrical Schematic
+
+The electrical schematic below is for the basic Compac Laser or Legend CNG Dispenser<BR>
+As all Compac CNG Dispensers are custom made to order to the Customer's requirements, there are many other features and options available that are not shown below.
+
+![image](15.2.3_CNG_elect_schematic.png)
 
 
 # Mechanical Installation
@@ -1134,17 +1179,48 @@ In this case the display will show the measured quantity (kg) / density factor (
 
 # Ambient Temperature E-Anb
 
+Pressure Probe Pressure points <BR>
+The following are the Low and High Pressure points for a standard Dual Hose CNG Dispenser with ONE pressure sensor per hose 
+that will appear on the K Factor switch menu.
+
+UBXX settings only appear on dual hose dispensers
+
+**Note** *The pressure probes are calibrated at the factory when the Dispenser is being manufactured and usually do not require recalibration. If calibration is required, refer to the Pressure Transducer Calibration section*
+
 # Low Pressure point calibration uA1L
+Side A, probe 1, low pressure point
 
-# Low Pressure point calibration ub1L
+# High Pressure point calibration uA1H
+Side A, probe 1, high pressure point
 
-# Low Pressure point calibration uA1H
+# Low Pressure point calibration uB1L
+Side B, probe 1, low pressure point
 
-# Low Pressure point calibration ub1H
+# High Pressure point calibration uB1H
+Side B, probe 1, high pressure point
+
+For Compac CNG Dispensers built with TWO pressure probes per hose, the following pressure points will also appear on the K Factor switch menu. These are for the second probe
+
+# Low Pressure point calibration uA2L
+Side A, probe 2, low pressure point
+
+# High Pressure point calibration uA2H
+Side A, probe 2, high pressure point
+
+# Low Pressure point calibration uB2L
+Side B, probe 2, low pressure point
+
+# High Pressure point calibration uB2H
+Side B, probe 2, high pressure point
 
 # Overfill time deb
 
+This in the number of seconds that the current pressure needs to be over the overfill pressure
+before the fill will end.
+
 # SdEL
+
+Startup delay. Not available on all Dispensers
 
 # 9A 
 
@@ -1152,7 +1228,7 @@ In this case the display will show the measured quantity (kg) / density factor (
 
 # C Configuration C
 
-# Comms protocol cc
+# Comms protocol including enable MODBUS **CC**
 
 Use the following table to setup COMMS as required.
 
@@ -1173,6 +1249,7 @@ Use the following table to setup COMMS as required.
 |               |                   |1 = Compac                 |
 |               |                   |2 = PEC                    |
 |               |                   |3 = Gilbarco               |                               
+|               |                   |9 = MODBUS enabled         |
 
 Change the Protocol and the mode to match the controller’s settings. Channel 1 is the default channel for dispensers (channel number should always match the with the comms board terminal block used).
 E.g. CC = 0113  Gilbarco on Channel 1, 5 Digit mode
@@ -1919,14 +1996,14 @@ To carry out the Calibration Test Fill Procedure Method 2:
 
 If the results are not within 0.5% of each other, you will need to change the calibration, as per the Calculate and Set the New K-Factor section above.
 
-# Pressure Transducer Calibration 
+# Pressure Probe Calibration 
 
 Calibrating the dispenser pressure transducers is done by setting the Pressure probe calibration points.<BR>
 The following procedure is how to set these points.
 
 **NOTE:** *The pressure transducers are calibrated at the factory and usually do not require recalibration.*
 
-To set pressure probe calibration points:<BR>
+# To set pressure probe calibration points:<BR>
 
 -	Degas the dispenser and close all outlet isolation valves
 -	Turn on the gas to the dispenser. 
@@ -1939,6 +2016,24 @@ To set pressure probe calibration points:<BR>
 -	Hang up the nozzle or press the STOP button.
 -	Set the uA1h (high pressure probe 1 calibration point) to 200. If there are 2 pressure transducers per side set Ua2h (high pressure probe 2 calibration point) as well
 -	Check current calibrated pressure is the same as the Pressure gauge 
+
+# Saving the new UXXL/UXXH Pressure Probe settings
+
+**IMPORTANT NOTE**  
+To prevent accidental loss of calibration while scrolling through menus, there is a lock digit at the start of the UXXL/UXXH settings.<BR>
+This digit needs to be cycled/incremented to save the calibrated value.<BR>
+Once locked, a 3 second beep will occur to indicate the new value has been saved.<BR>
+(The end digit value will reset back to 0 instantly and will not be seen to change)
+
+This needs to be done for each Pressure Probe pressure that is changed
+
+Example:
+
+Pressure reading is 123.4<BR>
+Lock digit is **0**<BR>
+**0** 1 2 3 .4
+
+<BR>
 
 # Ambient Temperature Sensor Calibration
 
@@ -1953,10 +2048,6 @@ Access the current dispenser ambient temperature reading.
 To adjust the dispenser reading:
 
 Adjust the dispenser’s ambient temperature reading to match that of the calibrated temperature meter.
-
-
-
-
 
 
 # Technical Specifications
@@ -2287,7 +2378,21 @@ These are all the Error codes available in the C5000. Some are product specific 
 
 # MODBUS
 
-MODBUS Registers
+# How to enable MODBUS
+
+Refer to the **cc** setting on the K Factor switch
+
+The 4th digit from the left needs to be set to 9
+
+# How to connect MODBUS to the C5K
+
+The MODBUS connects to the CI501 Comms board
+
+Connect MODBUS to the terminals marked **Tx** and **Rx** on Termninal P300
+
+![image](15.10.7_CNG_modbus_comms.png)
+
+# MODBUS Registers
 
 |Register|Type|Access|Designation|Operational|Notes
 |-|-|-|-|-|-
