@@ -6,7 +6,7 @@
 
 # Comfill V2 and Comfill LITE
 # Installation and Service Manual
-Updated 16 September 2026
+Updated 1 December 2026
 
 Comfill V2
 
@@ -612,15 +612,11 @@ Dispensing
 **Electrical Approvals**
 
 The Compac **Comfill V2** and **Comfill LITE** are **NOT** approved for installation in a hazardous area.<BR>
-Please consult the site's zone drawings to find the exact positions of the hazardous areas for the particular site.**<BR>
-
-The Compac **Comfill V2 Ex** has **ATEX** and **IECEx** approvals for installation in a hazardous area<BR>
-Latest copies of these approvals can be downloaded from the Compac Website
-The IECEx Approval number is tamped on a label on the C5000 Flame proof box 
-
+Please consult the site's zone drawings to find the exact positions of the hazardous areas for the particular site.<BR>
 
 For adequately ventilated fuel dispensing sites (not including CNG/NGV), in most cases the following will apply:<BR>
-- The unit is not designed to be constantly exposed to the elements. A shelter should be installed to protect it.<BR>
+-   The Comfill V2 has been specially designed for continuous exposure to direct sunlight and high ambient temperatures without the need for a shelter.<BR> 
+- The Environmental Temperature Range of the Comfill V2 is -25°C to +55° (Environmental class C)<BR>
 - The card reader and PIN pad should face away from the prevailing wind especially in dusty or wet areas.<BR>
 - In areas experiencing extremes of weather (heat, cold, wind, rain, salt spray etc.) consideration should be given to installing additional shelter.<BR>
 - The Comfill V2 location or protection should be such as to minimise the possibility of damage from vehicles, trailers, boats, or the like.<BR>
