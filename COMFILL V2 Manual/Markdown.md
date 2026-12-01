@@ -1,11 +1,18 @@
 
 ![image](Compac_front_page.png)
 
-
 <font size ="6">
 
 # Comfill V2 and Comfill LITE
+
+<font size ="3">
+
+<font size ="5">
+
 # Installation and Service Manual
+
+<font size ="3">
+
 Updated 1 December 2026
 
 Comfill V2
