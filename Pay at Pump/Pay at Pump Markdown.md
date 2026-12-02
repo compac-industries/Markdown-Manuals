@@ -14,7 +14,7 @@ Installation and Service Manual<BR>
 
 <font size ="3">
 
-Updated 1 December 2026
+Updated 2 December 2026
 
 <font size ="5">
 
@@ -22,7 +22,7 @@ Updated 1 December 2026
 
 <font size ="3">
 
-![image](20.1.1_PAP_wedge.png)
+![image](PaP_module_for_front_page.png)
 
 
 **Conditions of Use**
@@ -76,16 +76,6 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="6">
 
-[**Gateway Technical Drawings**](#gateway-technical-drawings)
-
-<font size ="3">
-
-[Gateway Footprint](#gateway-footprint)
-
-[Gateway Layout](#gateway-layout)
-
-<font size ="6">
-
 [**Pre-installation**](#pre-installation)
 
 <font size ="3">
@@ -98,27 +88,45 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="6">
 
-[**Installation**](#installation)
+[**System architecture**](#system-architecture)
+
+<font size ="3">
+
+[System overview](#system-architecture)
+
+<font size ="6">
+
+[**Pay at Pump Module Installation**](#pay-at-pump-module-installation)
 
 <font size ="3">
 
 [**Mechanical Installation**](#mechanical-installation)
 
-[Mounting](#)
-
-[Glanding](#glanding)
-
-[Perspex Guard](#perspex-guard)
+[Mounting the Pay at Pump Module on the Pump](#mounting-the-pay-at-pump-module-on-the-pump)
 
 [**Electrical Installation**](#electrical-installation) 
 
-[Pump setup](#pump-setup)
+[Connecting RS485 and 24V to the Pay at Pump Module ](#connecting-rs485-and-24v-to-the-pay-at-pump-module)
 
-[eSim](#esim)
+[Connecting Ethernet to the Pay at Pump Module](#connecting-ethernet-to-the-pay-at-pump-module)
 
-[230V Mains connection](#230v-mains-connection)
+[Pairing the Pumps to the Pay at Pump Module](#pairing-the-pumps-to-the-pay-at-pump-module)
 
-[Pump comms connection](#pump-comms-connection)
+<font size ="6">
+
+[**OPT / PT1 setup**](#opt--pt1-setup) 
+
+<font size ="3">
+
+[Connecting the 24V in an OPT](#connecting-the-24v-in-an-opt)
+
+[Connecting the 24V in a PT1](#connecting-the-24v-in-a-pt1)
+
+[Installing the Fuses](#installing-the-fuses) 
+
+[Installing the RS485 converter](#installing-the-rs485-converter) 
+
+[Connecting the Pump comms to the OPT / PT1](#connecting-the-pump-comms-to-the-opt--pt1)
 
 <font size ="6">
 
@@ -132,23 +140,13 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="3">
 
-[Cleaning the Cabinet](#cleaning-the-cabinet)
+[Cleaning the Pay at Pump Module](#cleaning-the-pay-at-pump-module)
 
 [Cleaning the Card Reader](#cleaning-the-card-reader)
 
 [Cleaning the PIN Pad](#cleaning-the-pin-pad)
 
 [Testing](#testing)
-
-[Removing and replacing the Perspex Guard](#removing-and-replacing-the-perspex-guard)
-
-[Modem](#modem)
-
-<font size ="6">
-
-[**Modem LEDs**](#modem-leds)
-
-<font size ="3">
 
 <font size ="6">
 
@@ -162,11 +160,13 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 <font size ="3">
 
+<BR>
+
 # Safety
 
-Please adhere to the following safety precautions at all times when working on the Compac Gateway.<BR>
-Failure to observe these safety precautions could result in damage to the Compac Gateway, injury, or death.<BR>
-Ensure that you read and understand all safety precautions before installing, servicing or operating the Compac Gateway.
+Please adhere to the following safety precautions at all times when working on the Compac Pay at Pump Module.<BR>
+Failure to observe these safety precautions could result in damage to the Compac Pay at Pump Module, injury, or death.<BR>
+Ensure that you read and understand all safety precautions before installing, servicing or operating the Compac Pay at Pump Module.
 
 **PRECAUTIONS**
 
@@ -202,66 +202,27 @@ These instructions are to be used as a guide only and may not cover all situatio
 
 **CAUTION**<BR>
 
-Always turn off the power to the Compac Gateway before removing the high voltage area Perspex guard. Never touch wiring or components inside the high voltage area with the power on.<BR>
-
-Always turn off the power to the Compac Gateway before removing or replacing software.<BR>
+Always turn off the power to the Compac Pay at Pump Module before commencing work.<BR>
 
 Always take basic anti-static precautions when working on the electronics, i.e., wearing a wristband with an earth strap.
 
-**240 Volts**<BR>
-
-The Compac Gateway is powered by 240 Volt AC mains power. The mains power enters the cabinet via a gland in the base and is connected to the terminal board. From the terminal board, the power supply goes to the power supply. The power supply steps down the 230 Volts AC to 12 volt DC to power the main electronic components.<BR>
-
-Technicians should be able to safely operate and diagnose a Gateway with the cabinet door open as long as they do not touch any of the 230 Volt powered components behind the Perspex cover or the 230 Volt terminals on the power supply.
 <BR>
-
-<font size ="6">
-
-# Gateway Technical Drawings
-
-<font size ="3">
-
-# Gateway Footprint 
-
-![image](14.1.3_GW_footprint.png)
-
-<BR>
-
-# Gateway Layout
-
-![image](14.1.2_GW_layout.png)
-
-<BR>
-
-# Pre-installation
-
 
 # Zone requirements and Electrical Approvals
 
 **Electrical Approvals**
 
 **DANGER: 
-the Compac Gateway is NOT approved for installation in a hazardous area.<BR>
+the Compac Pay at Pump Module is NOT approved for installation in a hazardous area.<BR>
 Please consult the site's zone drawings to find the exact positions of the hazardous areas for the particular site.**<BR>
 
-For adequately ventilated fuel dispensing sites (not including CNG/NGV), in most cases the following will apply:<BR>
-- The unit is not designed to be constantly exposed to the elements. A shelter should be installed to protect it.<BR>
-- The card reader and PIN pad should face away from the prevailing wind especially in dusty or wet areas.<BR>
-- In areas experiencing extremes of weather (heat, cold, wind, rain, salt spray etc.) consideration should be given to installing additional shelter.<BR>
-- The Gateway location or protection should be such as to minimise the possibility of damage from vehicles, trailers, boats, or the like.<BR>
-- On heavy vehicle sites, mounting the unit on a raised pad and/or installing bollards to help protect from damage should be considered.<BR>
-- If mounting on a post, the base needs to be attached to a smooth, level surface of sufficient strength to securely hold the retaining bolts or fasteners.<BR> 
-- The Gateway should be placed at least 8 metres from any above ground flammable liquid storage or handling facility other than a dispenser.<BR>
-- The Gateway should be placed at least 0.5 metres from any flammable liquid fuel dispensers and 1.5 metres from any LPG dispensers.<BR>
-- The Gateway should be mounted so that the base of the cabinet is at least 1.2 metres above the ground.<BR> 
-- If the Gateway is mounted on a post, and the post is within 4 metres of a dispenser or within 1 metre of the end of any fuel dispenser hose, then the entire interior of the post may be considered a hazardous area. Any cables running through, or electrical equipment mounted in the post should be suitable for that hazardous area (refer AS/NZS 2381).<BR>
-- Whenever running a cable through the post into the base of the cabinet always ensure that the cable entry into the cabinet uses a vapour tight gland.<BR> 
-- Generally, the area below the Gateway may be a hazardous area and therefore some appropriate signage may be required e.g. no smoking.<BR> 
-- Lighting should be provided during the hours of operation. Lighting should be sufficient to provide safe working conditions that include, but are not limited to, clear visibility of all markings on packages, signs, instruments and other necessary items. A minimum value of 50 lux is recommended.<BR>
+
 
 For more information and guidelines on classifications of hazardous zones, please refer to AS/NZS 60079-10.1 (Classification of Areas – Explosive gas atmospheres)<BR>
 These requirements do not apply to any specific site but are merely recommendations that will apply in most cases.<BR>
-The owner/installer must ensure that the installation complies with AS/NZS 3000, AS 1940, and any other applicable regulations.
+
+**Important Note:** The owner/installer must ensure that the installation complies with AS/NZS 3000, AS 1940, and any other applicable regulations.
+
 # Static Electricity Precautions
 Electronic components used are sensitive to static. Please take anti-static precautions.<BR>
 An anti-static wrist strap should be worn and connected correctly when working on any electronic equipment. If an anti-static wrist strap is unavailable, or in an emergency, hold onto an earthed part of the pump/dispenser frame whilst working on the equipment. This is not a recommended alternative to wearing an anti-static wrist strap.<BR>
@@ -294,140 +255,108 @@ Before you arrive on site, make sure you have a minimum of all the tools listed 
 - Multimeter
 - Laptop or smartphone with internet
 
-# Installation
+
+# System architecture
+
+# System overview
+
+![image](20.3.0_PAP_system.png)
+
+
+# Pay at Pump Module Installation
 
 # Mechanical Installation
 
-# Mounting
+# Mounting the Pay at Pump Module on the Pump 
 
-The Gateway can be mounted from the rear or the bottom of the unit. Refer to Footprints for locations of the mounting holes.<BR>
-To mount the unit, use the following:
 
-- 4x M8x25 button head hex drive stainless steel screws
-- 4x M8x16 button head hex drive stainless steel screws
-- 8x M8 nylon washers
-- 8x M8 stainless steel flat washers
-- 8x M8 stainless steel nuts
 
-Stainless steel is recommended due to the reduced risk of corrosion when exposed to weather conditions.<BR>
-The Gateway is suitable for outdoor installation.<BR>
-M8x25 screws are recommended for mounting from the rear of the unit and are suitable for mounting to surfaces up to 10mm thick.<BR>
-M8x16 screws are recommended for mounting from the bottom of the unit and are suitable for mounting to surfaces up to 4mm thick.<BR>
+With reference to the following drawing:
 
-# Glanding
+1. Mark out and cut a rectanglar hole + 4x mounting holes in the Pump door panel
 
-Grommets are supplied with the Gateway unit to blank off unused gland holes
+2. Mount the Pay at Pump Module using the locator fasteners and spacers as shown in the drawing which are supplied loose in a plastic bag with the Pay at Pump Module. 
 
-Any unused gland access holes should be blanked with the supplied grommets.<BR>
-19.1mm grommets will fit the 20mm access holes.<BR>
-
-# Perspex Guard
-
-A Perspex guard is supplied with the Gateway and will need to be removed to access the terminal board and baseboard.<BR>
-The location of the guard is as shown: 
-<BR>
-
-![image](14.1.4_GW_perspex_guard.png)
-
-**DANGER:** The unit must be isolated before attempting to remove or reattach the Perspex guard.<BR>
-
-The Perspex guard is attached with 4x M4x10 pozi screws and M4 nylon washers.<BR>
-An 8mm nut driver will be appropriate for removing and reattaching the Perspex guard.
-
-**NOTE:** *Always reattach the Perspex guard after working on the Comfill V2 unit.*<BR>
-<BR>
-**NOTE:** *Always reattach fuse covers after working on the Comfill V2 unit.*
+![image](ASM0211A_OPT_PAY_AT_PUMP_MODULE_C5K_Flat_panel_Type.png)
 
 <BR>
 
 # Electrical Installation 
 
-Scope of Electrical installation of the Gateway is as follows:
+Scope of Electrical installation at the Pay at Pump Module is as follows :
 
-1. Connect the 240V Mains<BR>
+1. Run RS485 + 24V cable from the OPT/PT1 to the first Pay at Pump Module and daisy chain to others
 
-2. Connect the Pump Comms<BR>
+2. Run Ethernet cable from internet connection to the Pay at Pump Module
 
-3. Fit the Modem Antenna
+3. Connect the RS485 (including 24VDC power) cables <BR>
+
+4. Connect the Internet cable <BR>
+
+5. Pair the Pumps to the Pay at Pump Module 
+<BR>
+
+# Connecting RS485 and 24V to the Pay at Pump Module  
+
+When the Pay at Pump Module arrives onsite, all internal wiring to the PINPad, Cardreader and Touch Screen and will already be connected.<BR>
+
+RS485 and 24V Power (from the OPT/PT1) connections are made on the DIN rail<BR>
+Refer to the PAY AT THE PUMP Module Terminal Rail Wiring Detail drawing below<BR>
+Connect to **Incoming RS485 Wiring** *Installer to connect*<BR> 
+
+**Notes:**<BR>
+1.  *The RS485 + 24V cable daisy chains to the next Pay at Pump Module*<BR>
+2. The BW-TSPAP-JMPR jumper link on the drawing will already be fitted by Compac 
+
+![image](IN013-A.png)
 
 
-# Pump setup
+# Connecting Ethernet to the Pay at Pump Module 
 
-The pumps are already set up on CompacOnline during provisioning of the Gateway unit during manufacure at the Compac Factory so it is not ususally necessary to do this as part of the installation.
+<BR>
 
+Plug the CAT5 ethernet cable into the ETHERNET MODULE on the rear of the Touch Screen
+
+# Pairing the Pumps to the Pay at Pump Module
+
+To ensure that each Pay at Pump Module authorises the correct Hose/Pump number, they need to be paired together
+
+When the system is first powered up, a prompt will appear on each Pay at Pump Module<BR>
+
+1. Enter Passcode
+2. Enter Pump number
+
+Once the Pump number has been entered, it will be paired to that Pay at Pump Module
+
+# OPT / PT1 setup 
+
+The Pay at Pump Module works with both the current Compac PT1 and the earlier OPT
+(The label on the side of the unit will confirm whether it is an OPT or a PT1)
+
+The difference between the OPT and the PT1 is that the PT1 has a 24V Power Supply but the OPT only has a 12V Power Supply
+On an OPT, it is necessary to instal a 12V to 24V Step up converter
+
+# Connecting the 24V in an OPT
+
+# Connecting the 24V in a PT1
+
+# Installing the Fuses 
+
+# Installing the RS485 converter 
+
+# Connecting the Pump comms to the OPT / PT1
+
+If it is an existing OPT/PT1, then the pumps will already be setup and working
 If additional pumps are required to be set up, this must be done on CompacOnline.
-
-# eSIM
-
-As the Gateway,in most cases,has already been set up in the Compac Factory with an eSIM, there is no physical SIM card requied
-
-
-# DIN Rail Connections
-
-When the Gateway arrives onsite, all internal wiring will already be connected.<BR>
-
-All site connections are to be made on the DIN rail<BR>
-
-Incoming external cables need to be glanded through the holes provided in the cabinet
-and then connected to the DIN rail which is mounted in the unit on the left hand side.<BR>
-
-The connections are as shown below: (This label is also inside the unit )
-
-
-![image](14.2.1_GW_din_rail_terminals.png)
-
-# 230V Mains connection
-
-Connect the 230V incoming Mains as shown: (This label is also inside the box)
-
-# Pump comms connection
-
-Connect pump comms to the DIN rail<BR>
-
-To connect a Compac pump to the Gateway with Compac comms:<BR>
-
-Connect the pump comms to CHANNEL 1 (COMMS) on the DIN Rail as shown in the SIDE DIN RAIL TERMINALS diagram
-For Compac Comms, connect thepump comms to **A/R1 (Red)** and **B1 (Black)**
-
-The CI533 Comms board should already be set up for Compac comms on Channel 1 during manufacture at the Compac factory
-Diagram below is for reference only if required. (This label is also inside the unit )
-
-![image](14.2.3_GW_comms_switches.png)
-
-
 
 # Servicing
 
-Having all the correct tools will make installation, upgrade and repair procedures easy and minimise the risk of damage to components.<BR>
-
-Before you arrive on site, make sure you have a minimum of all the tools listed here.
-
-- 5.5mm nut driver
-- 7mm nut driver
-- 8mm nut driver
-- T30 Torx drive bit or driver
-- T10 Torx drive bit or driver
-- Metric spanner set
-- Metric 3/8" or 1/4" drive socket set
-- 1/4" screwdriver bit holder
-- 1/4" A/F spanner
-- 6" adjustable spanner
-- Flat blade screwdriver set (1.5 - 5mm blades)
-- #0, #1, #2 Phillips screwdrivers
-- #1, #2 Pozidriv screwdrivers
-- Set of metric Allen (hex) keys
-- Fine long nose pliers, side cutters & pliers
-- Hacksaw
-- Stanley knife or similar sharp blade
-- Ruler
-- Multimeter
-- Laptop or smartphone with internet
 
 # Maintenance
 
-The Gateway is a relatively simple unit with no moving parts and therefore needs minimal maintenance. 
+The Pay at Pump Module has no moving parts and therefore needs minimal maintenance. 
 
-# Cleaning the Cabinet
+# Cleaning the Pay at Pump Module
 
 The cabinet should be cleaned with a soft cloth and non-abrasive cleaner to remove dirt, grease, graffiti and unauthorised stickers.<BR>
 All instruction and branding decals should be replaced if damaged or faded.<BR>
@@ -448,64 +377,6 @@ Do not use a rag wet with solvent or petrol as the PIN pad printing may be damag
 
 Regular zero dollar tests with valid PINs and Cards should be undertaken to ensure that the unit is operating correctly.  
 
-# Removing and replacing the Perspex Guard
-
-The Perspex guard houses the 230V components and will need to be removed to repair or replace components such as the power supply and several of the circuit boards.
-
-**DANGER**
-
-Ensure the unit is isolated before attempting to remove the Perspex guard.<BR>
-The unit should remain isolated while removing or repairing any components underneath the Perspex guard.<BR>
-Do not repower the unit until the guard is back in place.
-
-To remove the Perspex guard, simply unscrew the M4x10 pozi screws holding the guard in place.<BR>
-Replacement is the opposite of removal.<BR>
-
-# Modem
-The Modem is not repairable on site and will need to be replaced with a new part.<BR>
-
-It can be removed simply by removing the screws securing it to the gear plate, and by removing any cables connecting it to other components.
-
-
-# Modem LEDs
-
-The COMFILL V2 comes with a Comset modem, which has indicating LEDs to display the status of the modem.<BR>
-Refer to the following tables to understand the modem LEDs.
-
-![image](12.16.5_ComfillV2_modem_LEDs.png)
-
-Order of LEDs on the Modem is as follows:
-- LAN
-- WAN
-- WIFI
-- CELL
-- Signal
-- VPN
-- SYS
-
-
-|LED|	Indication Light|	Description|
-|---|-------------------|--------------|
-|SYS|On for 25 seconds|On for 25 seconds after power up
-|   |Blinking|System set-up normally|
-|   |Off or still on after 25 seconds|System set-up failure
-|LAN|Blinking|Ethernet data transmission|
-|   |Off|No Ethernet connection|
-|   |On|Ethernet is connected|
-|VPN|On|VPN tunnel set-up|
-|   |Off|VPN tunnel not set-up or VPN failure
-|CELL|On|Cell connection is ‘UP’ and now you have access to the Internet
-|WIFI|On|Wi-Fi enabled
-|    |Off|Wi-Fi disabled
-|    |Blinking|Ethernet data transmission
-|WAN|Off|No Ethernet connection
-|   |On|Ethernet is connected
-|Signal|Off|No signal, or signal checking is not ready
-|      |Blinks once every 4s|Signal bar is 1
-|      |Blinks once every 3s|Signal bar is 2
-|      |Blinks once every 2s|Signal bar is 3
-|      |Blinks once every 1s|Signal bar is 4
-|      |Blinks twice every 1s|Signal bar is 5
 
 <BR>
 
@@ -542,7 +413,7 @@ Spare parts for the Compac Pay at Pump Module are as follows:
 |BL-STM32H7-POE|7" TOUCH SCREEN COLOUR DSPLAY
 |F-CONV-232-485|RS232 to RS485 Converter
 
-
+![image](2.4.1_PAP_spare_parts.png)
 
 
 
