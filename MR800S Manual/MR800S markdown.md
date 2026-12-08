@@ -5,7 +5,10 @@
 
 # Compac Ultra MR800S Dispenser
 # Installation & Service Manual
-Updated 9 September, 2026
+
+Including MR800S and MMR800S Tank Kits<BR>
+
+Updated 8 December, 2026
 
 <BR>
 
@@ -94,6 +97,8 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 [4.1 Incoming Mains](#41-incoming-mains)
 
 [4.2 Terminal Board connections](#42-terminal-board-connections)
+
+[4.2A Solenoid connections for Tank kits](#42a-solenoid-connections-for-tank-kits)
 
 [4.3 Comms connections](#43-comms-connections)
 
@@ -305,6 +310,28 @@ follows:<BR>
 # 4.2 Terminal Board connections
 
 ![image](17.1.1_MR800S_schematic.png)
+
+<BR>
+
+# 4.2A Solenoid connections for Tank kits
+
+On a complete MR800S dispenser manufactured by Compac, the Solenoids will be already wired to the Terminal Board<BR>
+
+On a Tank Kit, the Solenoids will need to be wired to the Terminal Board by the Installer as follows:
+
+|Function |Terminal Block number|Terminal|Model|
+|---------|---------------------|--------|-----|
+|External Pump Contactor Side A|T1|SIDE A MTR RELAY (LOW)|MR800S and MMR800S| 
+|Upstream Solenoid Side A|T2|SIDE A PSF (MED)|MR800S and MMR800S| 
+|Downstream Solenoid Side A|T3|SIDE A SFS (HIGH)|MR800S and MMR800S 
+|External Pump Contactor Side B|T4|SIDE B MTR RELAY (LOW)|MMR800S only|
+|Upstream Solenoid Side B|T5|SIDE B PFS (MED)|MMR800S only|
+|Downstream Solenoid Side B|T6|SIDE B SFS (HIGH)|MMR800S only|
+
+**NOTE**<BR>
+On an MMR800S Dual hose Tank kit, if there is only one External Pump supplying both hoses, then the two External Pump outputs **MTR RELAY (LOW) T1** and **MTR RELAY (LOW) T4** may be linked and a single feed taken to the External Pump Contactor
+
+<BR>
 
 # 4.3 Comms connections
 The comms I/O is controlled by the connections to the CI501 Comms board which is piggy backed on the Power Supply inside the flame-proof enclosure.<BR>

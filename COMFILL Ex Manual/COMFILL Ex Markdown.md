@@ -143,6 +143,7 @@ Copyright ©2015 Compac Industries Limited, All Rights Reserved
 
 [- Connecting a VeederRoot EMR4 Pulser](#--connecting-a-veederroot-emr4-pulser-to-the-gpio-board) 
 
+[- Connecting a Liquip ERP200 Pulser](#--connecting-a-liquip-erp200-pulser)
 
 <font size ="5">
 
@@ -594,6 +595,44 @@ However, Compac does not supply them because they do not always know the Make, M
 For 5 volts, the pull up resisters should be 820Ω.
 
 3.  If the count direction is reversed, simply swap Channel A and Channel B.
+
+<BR>
+
+# - Connecting a Liquip ERP200 Pulser
+
+Although the Liquip ERP200 Pulser supports One, Two and Three channel modes, Compac recommends that this pulser is connected in three channel mode. This will allow the C5000 to detect errror states such as reverse flow and pulser disconnected.
+
+If the data sheet for Liquip ERP200 being used specifies that it has PUSH-PULL outputs, pull up resistors should not be required.
+
+**Important Notes:**<BR>
+
+1. The Liquip ERP200 Pulser requires a supply voltage of +9VDC to +30VDC. The GPIO board can only supply 5 volts<BR>
+There is no provision on the GPIO board for powering the ERP200 Pulser.<BR>
+Pulsers requiring more than 5VDC must be powered from another source. It is the responsibility of the Installer to to provide this
+
+2. **ISO_G1** on the GPIO board is an isolated ground and should not be connected to the main chassis ground
+
+3. If the Pulser is installed in a hazardous area, the External Power Supply should be Intrinsically Safe and
+comply with the Certification Parameters of the Pulser. (Refer to the manufacturer’s data sheet for these parameters)<BR>
+
+4. Cables to Pulser and External Power Supply should be glanded into the Flame-proof box through explosion-proof glands<BR>
+
+Connect the Liquip Pulser to the GPIO board as follows and according to the following diagram 
+
+**Note:** **+V** and **OUT** terminals on the the GPIO board are NOT connected
+
+|ERP200 Internal connector name|ERP wire colour|Connect to                |
+|------------------------------|---------------|--------------------------|
+|+V                            |Brown          |External Power Supply +ve | 
+|P1                            |Black          |IN1 on GPIO board         |
+|P2                            |Blue           |IN2 on GPIO board         |
+|P3                            |Grey           |IN3 on GPIO board         |
+|GND                           |Green          |External Power Supply -ve **+** **ISO_G1** on GPIO board |
+
+
+![image](6.1.6_GPIO_Liquip_ERP200_pulser.png)
+
+
 
 <BR>
 
